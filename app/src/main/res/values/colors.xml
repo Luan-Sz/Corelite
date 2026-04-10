@@ -1,0 +1,18 @@
+<resources>
+    <color name="verde_escuro">#2E7D32</color>
+    <color name="verde_claro">#66BB6A</color>
+    <color name="branco">#FFFFFF</color>
+    <color name="cinza">#EEEEEE</color>
+    <color name="vermelho">#D32F2F</color>
+
+    <!-- padrão android -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- cores do tema padrão -->
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+</resources>

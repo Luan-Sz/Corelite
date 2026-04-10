@@ -1,0 +1,62 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/branco">
+
+    <!-- Título -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Resumo do Dia"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/verde_escuro"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Linha -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/cinza"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Label pequeno -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Total atual"
+        android:textSize="14sp"
+        android:textColor="#666666"
+        android:layout_marginBottom="4dp"/>
+
+    <!-- Resultado grande -->
+    <TextView
+        android:id="@+id/txtResultado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="@color/verde_claro"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Botão voltar -->
+    <Button
+        android:id="@+id/btnVoltar"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Voltar"
+        android:textColor="@color/branco"
+        android:backgroundTint="@color/verde_escuro"/>
+
+    <!-- Botão zerar total -->
+    <Button
+        android:id="@+id/btnZerar"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Zerar total"
+        android:backgroundTint="@color/vermelho"
+        android:textColor="@color/branco"/>
+</LinearLayout>
