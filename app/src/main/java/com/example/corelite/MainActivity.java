@@ -27,7 +27,7 @@ public class MainActivity extends AppCompatActivity {
 
                 String valorTexto = edtValor.getText().toString().trim();
 
-                // valida se está vazio
+                
                 if (valorTexto.isEmpty()) {
                     edtValor.setError("Digite um valor");
                     return;
@@ -36,7 +36,7 @@ public class MainActivity extends AppCompatActivity {
                 try {
                     double valor = Double.parseDouble(valorTexto);
 
-                    // valida se é maior que zero
+                    
                     if (valor <= 0) {
                         edtValor.setError("Digite um valor válido");
                         return;
